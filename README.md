@@ -49,7 +49,7 @@ DevOps:     Docker • Nginx • Git • GitHub • Scrum • UML
 ### Engineering Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=F3LP5-B&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=ffffff&area=true&hide_border=true" alt="Contribution Graph" width="100%" />
+  <img src="https://raw.githubusercontent.com/F3LP5-B/F3LP5-B/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
 </div>
 
 <br>

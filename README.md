@@ -5,7 +5,6 @@
 </div>
 
 <p align="center">
-  <a href="https://github.com/F3LP5-B/F3LP5-B/blob/main/Felipe_Braganca_Godinho_Cv.pdf"><img src="https://img.shields.io/badge/Resume_%2F_CV-View_PDF-238636?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume PDF" /></a>
   <a href="https://persona5-interactive-cv.vercel.app/"><img src="https://img.shields.io/badge/Interactive_CV-Persona_5_UI-E60012?style=for-the-badge&logo=vercel&logoColor=white" alt="Interactive CV" /></a>
 </p>
 
@@ -65,9 +64,9 @@ DevOps:     Docker • Nginx • Git • GitHub • Scrum • UML
 > focus:     Clean architecture, interactive UI, and data-heavy web apps
 ```
 
-Currently interning at the **Secretariat of Economic Development (Prefeitura de Nova Lima)** while studying **Software Engineering at PUC Minas** (5th semester, Class of 2028). I use GitHub daily alongside Scrum, UML, and technical documentation to ship maintainable software.
+Currently interning at the **Secretariat of Economic Development (Prefeitura de Nova Lima)** while studying **Software Engineering at PUC Minas** (5th semester, Class of 2028)[cite: 7]. I use GitHub daily alongside Scrum, UML, and technical documentation to ship maintainable software.
 
-- **Resume (PDF):** [Felipe_Braganca_Godinho_Cv.pdf](https://github.com/F3LP5-B/F3LP5-B/blob/main/Felipe_Braganca_Godinho_Cv.pdf)
 - **Interactive Portfolio:** [persona5-interactive-cv.vercel.app](https://persona5-interactive-cv.vercel.app/)
+- **GitHub:** [github.com/F3LP5-B](https://github.com/F3LP5-B)
 
 </details>

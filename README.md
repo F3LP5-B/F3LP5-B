@@ -1,51 +1,72 @@
+<div align="center">
+  <a href="https://github.com/F3LP5-B">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Felipe+Bragan%C3%A7a+%F0%9F%91%8B;Front-end+Developer+%7C+Next.js+%26+TypeScript;Building+Data+Dashboards+%26+AI+Workflows" alt="Typing SVG" />
+  </a>
+</div>
+
+<p align="center">
+  <a href="https://persona5-interactive-cv.vercel.app/"><img src="https://img.shields.io/badge/Interactive_CV-Persona_5_UI-E60012?style=for-the-badge&logo=vercel&logoColor=white" alt="Interactive CV" /></a>
+  <a href="https://github.com/F3LP5-B"><img src="https://img.shields.io/badge/GitHub-F3LP5--B-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
+
+---
+
 ```mermaid
 flowchart LR
-    A([Felipe Bragança]) --> B[Front-end & UI<br/>Next.js · React · TS]
-    A --> C[Data & Back-end<br/>PostgreSQL · Prisma · ETL]
-    A --> D[Automação com IA<br/>Processos internos]
-    A --> E[Engenharia de Software<br/>PUC Minas]
+    A([Felipe Bragança]) --> B[Front-end Engineering<br/>Next.js 15 · React · TS]
+    A --> C[End-to-End Data<br/>PostgreSQL · Prisma · ETL]
+    A --> D[AI Automation<br/>Internal Workflows]
+    A --> E[Software Engineering<br/>B.S. @ PUC Minas]
 
-    style A fill:#161b22,stroke:#58a6ff,stroke-width:2px,color:#c9d1d9
+    style A fill:#0d1117,stroke:#58a6ff,stroke-width:2px,color:#f0f6fc
     style B fill:#161b22,stroke:#30363d,color:#c9d1d9
     style C fill:#161b22,stroke:#30363d,color:#c9d1d9
     style D fill:#161b22,stroke:#30363d,color:#c9d1d9
     style E fill:#161b22,stroke:#30363d,color:#c9d1d9
 ```
 
-**No momento, estou focado em quatro frentes:** desenvolvimento front-end moderno com Next.js e TypeScript, construção de um painel interno de dados para a Prefeitura de Nova Lima, automação de fluxos internos com IA e minha graduação em Engenharia de Software na PUC Minas.
+**Right now I'm focused on four things:** crafting responsive interfaces with Next.js and TypeScript, engineering an internal data platform for the Municipality of Nova Lima, building AI-driven automations to streamline public workflows, and pursuing my Software Engineering degree at PUC Minas.
 
-### Experiência & Projetos em Destaque
+### Selected Work
 
 | | |
 | :--- | :--- |
-| **Painel Interno de Dados**<br>*(Prefeitura de Nova Lima)* | Next.js 15 (App Router) · TypeScript · Tailwind · Shadcn UI · Recharts. Dashboards interativos, ciclo completo de ETL e deploy com Docker + Nginx. |
-| **Back-end & Arquitetura** | PostgreSQL · Prisma ORM · JWT · React Hook Form + Zod. Regras de negócio, autenticação segura e modelagem de dados públicos. |
-| **Automação com IA** | Desenvolvimento de solução inteligente para automatizar processos internos da aplicação e facilitar o uso pelos servidores. |
-| **[Economic Radar 360](https://github.com/F3LP5-B)** | TypeScript · Visualização de dados públicos com dashboards dinâmicos e gráficos interativos. |
-| **[Interactive CV](https://persona5-interactive-cv.vercel.app/)** | Currículo web interativo inspirado na UI de *Persona 5* — foco em micro-interações, layout criativo e performance no front-end. |
+| **Government Data Platform**<br>*(Nova Lima City Hall)* | Next.js 15 (App Router) · TypeScript · Tailwind · Shadcn UI · Recharts. Interactive dashboards, full ETL pipeline, and containerized deployment with Docker + Nginx. |
+| **Full-Stack & Data Core** | PostgreSQL · Prisma ORM · JWT · React Hook Form + Zod. Role-based authentication, strict schema validation, and public economic data modeling. |
+| **Internal AI Automation** | Designing and integrating an AI layer to automate repetitive internal workflows and improve usability for non-technical staff. |
+| **[Economic Radar 360](https://github.com/F3LP5-B)** | TypeScript · Public economic data visualization engine featuring dynamic filters and interactive analytical charts. |
+| **[Interactive Web Resume](https://persona5-interactive-cv.vercel.app/)** | Stylized web portfolio inspired by *Persona 5* UI — built with a focus on bold typography, smooth transitions, and custom interactions. |
 
-### Stack
+### Tech Stack
 
-**Front-end** Next.js 15 · React · TypeScript · Tailwind CSS · Shadcn UI · Recharts  
-**Back-end & Dados** PostgreSQL · Prisma ORM · JWT · Zod · ETL & Dashboards  
-**DevOps & Processo** Docker · Nginx · Git · GitHub · Scrum · UML  
+```yaml
+Frontend:   Next.js 15 • React • TypeScript • Tailwind CSS • Shadcn UI • Recharts
+Backend:    PostgreSQL • Prisma ORM • JWT • Zod • Node.js • Java
+Data & AI:  ETL Pipelines • Data Modeling • Workflow Automation • Dashboards
+DevOps:     Docker • Nginx • Git • GitHub • Scrum • UML
+```
 
-### Atividade
+### Engineering Activity
 
-[![Gráfico de Contribuições](https://github-readme-activity-graph.vercel.app/graph?username=F3LP5-B&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=ffffff&area=true&hide_border=true)](https://github.com/F3LP5-B)
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=F3LP5-B&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=ffffff&area=true&hide_border=true" alt="Contribution Graph" width="100%" />
+</div>
 
 <br>
 
 <details>
-<summary><i>para quem rolou até o final...</i></summary>
+<summary><i>for the engineers & recruiters who scroll all the way down</i></summary>
 <br>
 
-Estudante de Engenharia de Software na **PUC Minas** e estagiário de TI na **Secretaria de Desenvolvimento Econômico da Prefeitura de Nova Lima**. 
+```text
+> status:   Open to Front-end Developer roles (Next.js / React / TypeScript)
+> location: Nova Lima, MG — Brazil (Remote / Hybrid)
+> focus:    Clean architecture, interactive UI, and data-heavy web apps
+```
 
-Busco oportunidades como **Desenvolvedor Front-end (Next.js / React / TypeScript)** para contribuir com times de produto, escrever código limpo e continuar evoluindo na prática.
+Currently interning at the **Secretariat of Economic Development (Prefeitura de Nova Lima)** while studying **Software Engineering at PUC Minas**. I use GitHub daily alongside Scrum, UML, and technical documentation to ship maintainable software.
 
-- **Portfólio Interativo:** [persona5-interactive-cv.vercel.app](https://persona5-interactive-cv.vercel.app/)
+- **Interactive Portfolio:** [persona5-interactive-cv.vercel.app](https://persona5-interactive-cv.vercel.app/)
 - **GitHub:** [github.com/F3LP5-B](https://github.com/F3LP5-B)
-- **Foco atual:** Interfaces responsivas, visualização de dados e integração com IA.
 
 </details>
